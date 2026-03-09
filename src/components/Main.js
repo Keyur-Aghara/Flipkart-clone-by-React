@@ -15,69 +15,7 @@ function Main() {
     return (
         <>
             <div>
-                <header className="flipkart-header" style={{ backgroundColor: 'white', color: 'black', marginBottom: 6 }}>
-                    <div className="container">
-                        <div className="row align-items-center g-0">
-                            <div className="col-md-1">
-                                <Link to="#" className="logo" style={{ color: 'rgba(15, 15, 221, 0.801)' }}>
-                                    <i>Flipkart</i>
-                                </Link>
-                                <div>
-                                    <small style={{ fontStyle: 'italic', fontSize: 11 }}>Explore <span style={{ color: 'var(--flipkart-yellow)' }}>Plus</span></small>
-                                </div>
-                            </div>
-                            <div className="col-md-6">
-                                <div className="search-container">
-                                    <div className="search-bar">
-                                        <svg className="search-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="m21 21-6-6m2-5a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z" />
-                                        </svg>
-                                        <input type="text" className="search-input" placeholder="Search for Products, Brands and More" autoComplete="off" />
-                                    </div>
-                                </div>
-                            </div>
-                            <div className="col-5">
-                                <div className="header-links" style={{ marginLeft: 10 }}>
-                                    <div className="dropdown-container">
-                                        <div className="dropdown">
-                                            <Link className="dropdown-toggle" to="/Login_page" data-bs-toggle="dropdown" aria-expanded="false" style={{ color: 'black' }}><i className="fas fa-user me-1" />
-                                                Login</Link>
-                                            <ul className="dropdown-menu">
-                                                <li><Link className="dropdown-item" to="/Login_page" style={{ color: 'black' }}>New
-                                                    Customer ?<span style={{ color: 'black', marginLeft: 50 }}>Sign
-                                                        up</span></Link></li>
-                                                <li>
-                                                    <hr className="dropdown-divider" />
-                                                </li>
-                                                <li><Link className="dropdown-item" to="#" style={{ color: 'black' }}><i className="fas fa-user me-1" />&nbsp; My Profile</Link></li>
-                                                <li><Link className="dropdown-item" to="/Flpkart_plus" style={{ color: 'black' }}><i className="fa-solid fa-plus" /> &nbsp; Flipkart Plus Zone</Link></li>
-                                                <li><Link className="dropdown-item" to="#" style={{ color: 'black' }}><i className="fa-solid fa-box-open" /> &nbsp; Orders</Link></li>
-                                                <li><Link className="dropdown-item" to="#" style={{ color: 'black' }}><i className="fa-solid fa-heart" /> &nbsp; Wishlists</Link></li>
-                                                <li><Link className="dropdown-item" to="#" style={{ color: 'black' }}><i className="fa-solid fa-gift" /> &nbsp; Rewards</Link></li>
-                                                <li><Link className="dropdown-item" to="#" style={{ color: 'black' }}><i className="fa-solid fa-credit-card" /> &nbsp; Gift Cards</Link></li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                    <Link to="#" style={{ color: 'black' }}><i className="fas fa-store me-1" /> Become a Seller</Link>
-                                    <Link to="#" style={{ color: 'black' }}><i className="fas fa-shopping-cart me-1" /> Cart</Link>
-                                    <div className="dropdown-container">
-                                        <div className="dropdown">
-                                            <Link className="dropdown-toggle" to="#" data-bs-toggle="dropdown" aria-expanded="false" style={{ color: 'black' }}><i className="fas fa-ellipsis-v me-1" /> More</Link>
-                                            <ul className="dropdown-menu">
-                                                <li><Link className="dropdown-item" to="/Notification" style={{ color: 'black' }}><i className="fa-solid fa-bell" />&nbsp; Notification Preferences</Link>
-                                                </li>
-                                                <li><Link className="dropdown-item" to="#" style={{ color: 'black' }}><i className="fa-solid fa-headphones" /> &nbsp; 24x7 Customer Care</Link>
-                                                </li>
-                                                <li><Link className="dropdown-item" to="#" style={{ color: 'black' }}><i className="fa-solid fa-arrow-trend-up" /> &nbsp; Advertise</Link></li>
-                                                <li><Link className="dropdown-item" to="#" style={{ color: 'black' }}><i className="fa-solid fa-download" /> &nbsp; Download App</Link></li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </header>
+                
                 <nav className="nav-bar" style={{ marginBottom: 6 }}>
                     <div className="container">
                         <div className="nav-categories">

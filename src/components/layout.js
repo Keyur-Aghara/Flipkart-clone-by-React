@@ -1,52 +1,76 @@
 import React from "react";
 import './Navbar.css'
 import { Outlet } from "react-router-dom";
-import'./Footer.css'
+import './Footer.css'
 import { Link } from "react-router-dom";
 
 function Layout() {
     return (
         <>
             <div>
-                <nav className="k-navbar">
-                    <div className="k-navbar-container">
-                        <div className="k-navbar-left">
-                            <div className="logo">
-                                <Link to="/Main">
-                                    <div className="logo-text">Flipkart</div>
-                                    <div className="logo-subtitle">Explore <span>Plus</span>
-                                        <svg width={10} height={10} viewBox="0 0 10 10" style={{ marginLeft: 2 }}>
-                                            <path fill="#ffe500" d="M5 0L6.545 3.455L10 5L6.545 6.545L5 10L3.455 6.545L0 5L3.455 3.455L5 0Z" />
-                                        </svg>
-                                    </div>
+                <header className="flipkart-header" style={{ backgroundColor: 'white', color: 'black', marginBottom: 6 }}>
+                    <div className="container">
+                        <div className="row align-items-center g-0">
+                            <div className="col-md-1">
+                                <Link to="#" className="logo" style={{ color: 'rgba(15, 15, 221, 0.801)' }}>
+                                    <i>Flipkart</i>
                                 </Link>
+                                <div>
+                                    <small style={{ fontStyle: 'italic', fontSize: 11 }}>Explore <span style={{ color: 'var(--flipkart-yellow)' }}>Plus</span></small>
+                                </div>
                             </div>
-                            <div className="search-container">
-                                <input type="text" className="search-box" placeholder="Search for products, brands and more" />
-                                <button className="search-button">
-                                    <svg viewBox="0 0 24 24">
-                                        <path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" />
-                                    </svg>
-                                </button>
+                            <div className="col-md-6">
+                                <div className="search-container">
+                                    <div className="search-bar">
+                                        <svg className="search-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="m21 21-6-6m2-5a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z" />
+                                        </svg>
+                                        <input type="text" className="search-input" placeholder="Search for Products, Brands and More" autoComplete="off" />
+                                    </div>
+                                </div>
                             </div>
-                        </div>
-                        <div className="k-navbar-right">
-                            <button className="login-btn">Login</button>
-                            <a href="#" className="become-seller">Become a Seller</a>
-                            <button className="more-dropdown">More
-                                <svg className="dropdown-arrow" viewBox="0 0 24 24">
-                                    <path d="M7 10l5 5 5-5z" />
-                                </svg>
-                            </button>
-                            <button className="cart-btn">
-                                <svg className="cart-icon" viewBox="0 0 24 24">
-                                    <path d="M7 18c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12L8.1 13h7.45c.75 0 1.41-.41 1.75-1.03L21.7 4H5.21l-.94-2H1zm16 16c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z" />
-                                </svg>
-                                Cart
-                            </button>
+                            <div className="col-5">
+                                <div className="header-links" style={{ marginLeft: 10 }}>
+                                    <div className="dropdown-container">
+                                        <div className="dropdown">
+                                            <Link className="dropdown-toggle" to="/Login_page" data-bs-toggle="dropdown" aria-expanded="false" style={{ color: 'black' }}><i className="fas fa-user me-1" />
+                                                Login</Link>
+                                            <ul className="dropdown-menu">
+                                                <li><Link className="dropdown-item" to="/Login_page" style={{ color: 'black' }}>New
+                                                    Customer ?<span style={{ color: 'black', marginLeft: 50 }}>Sign
+                                                        up</span></Link></li>
+                                                <li>
+                                                    <hr className="dropdown-divider" />
+                                                </li>
+                                                <li><Link className="dropdown-item" to="#" style={{ color: 'black' }}><i className="fas fa-user me-1" />&nbsp; My Profile</Link></li>
+                                                <li><Link className="dropdown-item" to="/Flpkart_plus" style={{ color: 'black' }}><i className="fa-solid fa-plus" /> &nbsp; Flipkart Plus Zone</Link></li>
+                                                <li><Link className="dropdown-item" to="#" style={{ color: 'black' }}><i className="fa-solid fa-box-open" /> &nbsp; Orders</Link></li>
+                                                <li><Link className="dropdown-item" to="#" style={{ color: 'black' }}><i className="fa-solid fa-heart" /> &nbsp; Wishlists</Link></li>
+                                                <li><Link className="dropdown-item" to="#" style={{ color: 'black' }}><i className="fa-solid fa-gift" /> &nbsp; Rewards</Link></li>
+                                                <li><Link className="dropdown-item" to="#" style={{ color: 'black' }}><i className="fa-solid fa-credit-card" /> &nbsp; Gift Cards</Link></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <Link to="#" style={{ color: 'black' }}><i className="fas fa-store me-1" /> Become a Seller</Link>
+                                    <Link to="#" style={{ color: 'black' }}><i className="fas fa-shopping-cart me-1" /> Cart</Link>
+                                    <div className="dropdown-container">
+                                        <div className="dropdown">
+                                            <Link className="dropdown-toggle" to="#" data-bs-toggle="dropdown" aria-expanded="false" style={{ color: 'black' }}><i className="fas fa-ellipsis-v me-1" /> More</Link>
+                                            <ul className="dropdown-menu">
+                                                <li><Link className="dropdown-item" to="/Notification" style={{ color: 'black' }}><i className="fa-solid fa-bell" />&nbsp; Notification Preferences</Link>
+                                                </li>
+                                                <li><Link className="dropdown-item" to="#" style={{ color: 'black' }}><i className="fa-solid fa-headphones" /> &nbsp; 24x7 Customer Care</Link>
+                                                </li>
+                                                <li><Link className="dropdown-item" to="#" style={{ color: 'black' }}><i className="fa-solid fa-arrow-trend-up" /> &nbsp; Advertise</Link></li>
+                                                <li><Link className="dropdown-item" to="#" style={{ color: 'black' }}><i className="fa-solid fa-download" /> &nbsp; Download App</Link></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </div>
-                </nav>
+                </header>
                 <div className="k-k-menu-bar">
                     <div className="k-k-menu-container">
                         <div className="dropdown-container">
@@ -1066,8 +1090,8 @@ function Layout() {
                 </div>
             </div>
 
-            <Outlet/>
-            
+            <Outlet />
+
             <footer className="footer">
                 <div className="footer-container">
                     <div className="footer-top">
